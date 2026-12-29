@@ -41,7 +41,7 @@
       "onnx": "models/pgss_w32_765_seed20260827.onnx",
       "output": "pgss_logit",
       "raw_logit": true,
-      "threshold_logit": 2.344194173812866,
+      "threshold_logit": 2.225609064102173,
       "checkpoint_val_selected_threshold_logit": 2.225609064102173,
       "dense_reference": "models/pgss_w32_765_seed20260827.onnx"
     },
@@ -53,7 +53,7 @@
       },
       "output": "pgss_core_logit [B,1,32,32]",
       "raw_logit": true,
-      "threshold_logit": 2.344194173812866
+      "threshold_logit": 2.225609064102173
     }
   },
   "training_provenance": {
@@ -77,6 +77,6 @@
   },
   "notes": [
     "Dense graph is a reference graph; Conditional Sparse deployment should use pgss_tile with host-side 32x32 core placement.",
-    "The checkpoint ActiveFire-Val selected threshold 2.225609064102173 is retained separately; formal inference used 2.344194173812866."
+    "The deployed verifier graphs (pgss and pgss_tile) use the ActiveFire-Val frozen threshold 2.225609064102173; 2.344194173812866 belongs only to the training-time full-PGSS scanner."
   ]
 }

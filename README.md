@@ -264,8 +264,9 @@ seeds under the formal frozen-threshold protocol described in section 5:
 Notes:
 
 - Pixel-level metrics are seed-aggregated values from the paper. This
-  repository ships the runnable configuration of seed `20260827` only; the
-  other seeds and the trained weights are not bundled (section 8).
+  repository ships the runnable configuration of seed `20260827` only;
+  pretrained weights for seed `20260827` are provided in GitHub Releases
+  (section 8).
 - In this repository's evaluator, Land8Fire-Test is produced twice: a strict
   zero-shot pass (ActiveFire-Val thresholds, section 5 item 3) and a
   target-calibrated diagnostic pass (thresholds from Land8Fire-Val, section 5
@@ -276,15 +277,9 @@ Notes:
 
 ## 8. Outputs and Weights
 
-Training and evaluation output directories typically include:
+Pretrained PyTorch weights for seed `20260827` are available in [GitHub Releases (`v1.0.0`)](https://github.com/HIAS-Zhao/STR-Net/releases/tag/v1.0.0) (`strnet_v1_seed20260827_weights.tar.gz`, extract to the repository root).
 
-- `output/SEED_20260827/gate/SpectralMLPGate_best.pth`
-- `output/SEED_20260827/candidate/activefire_train_candidate_tiles.{csv,pt}`
-- `output/SEED_20260827/candidate/model/model_best.pth`
-- `output/SEED_20260827/supinit_nokd_40E/model/model_best.pth`
-- `output/SEED_20260827/supinit_nokd_40E/evaluation/FORMAL_RESULT.json`,
-  `FORMAL_SUMMARY.csv`, `THRESHOLD_CURVE.csv`, `SCENE_METRICS.csv`,
-  `TILE_COVERAGE.csv`, `FORMAL_REPORT.md`
+- **Weights (`output/`)**: `SEED_20260827/{gate/SpectralMLPGate_best.pth, candidate/model/model_best.pth, supinit_nokd_40E/model/model_best.pth}` and `frozen/full_pgss_scanner_model_best.pth` (training/eval comparator only).
 
 ## 9. License and Citation
 

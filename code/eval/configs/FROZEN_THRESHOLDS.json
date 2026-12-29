@@ -8,7 +8,7 @@
   },
   "gate": {
     "checkpoint": "output/SEED_20260827/gate/SpectralMLPGate_best.pth",
-    "checkpoint_sha256": "83bc878b84d16fc7740a237e1b85b3f4241f59be9a8e4fd729ebfbefc172165f",
+    "checkpoint_sha256": "c99533b3f90eb915424d2bcc67bcf5296001ff9edf91bca84ed278abd0ba0147",
     "logit_threshold": -6.143380165100098,
     "probability_threshold": 0.002149229375984409,
     "source": "ActiveFire-Val",
@@ -17,11 +17,12 @@
       "Land8Fire-Test zero-shot",
       "Land8Fire-Test target-calibrated"
     ],
-    "comparison_rule": "candidate_pixels = valid & (gate_logit >= logit_threshold)"
+    "comparison_rule": "candidate_pixels = valid & (gate_logit >= logit_threshold)",
+    "original_training_checkpoint_sha256": "83bc878b84d16fc7740a237e1b85b3f4241f59be9a8e4fd729ebfbefc172165f"
   },
   "verifier": {
     "checkpoint": "output/SEED_20260827/supinit_nokd_40E/model/model_best.pth",
-    "checkpoint_sha256": "da0f0c4f51d4d496d1d38398da6cccf9f0e60d880697c441483cfb4d53d7f3a8",
+    "checkpoint_sha256": "622a48ae43dc40ec094d8c165a97fb32c18f70332af55c252ae8819db6e5676a",
     "architecture": "PGSSTinyV1(in_channels=3, width=32, head_width=8), 4401 parameters",
     "activefire_source_frozen": {
       "logit_threshold": 2.225609064102173,
@@ -58,7 +59,8 @@
         "recall": 0.9112942365024811,
         "f1": 0.9176016515573109
       }
-    }
+    },
+    "original_training_checkpoint_sha256": "da0f0c4f51d4d496d1d38398da6cccf9f0e60d880697c441483cfb4d53d7f3a8"
   },
   "full_pgss_comparator": {
     "note": "scanner/full-PGSS baseline used only for comparison rows (full_pgss_metrics, gate_original_pgss_metrics); not part of the STR-Net head",
@@ -67,7 +69,9 @@
     "frozen_in": [
       "configs/supinit_nokd_40e.json",
       "configs/candidate_765.json"
-    ]
+    ],
+    "checkpoint": "output/frozen/full_pgss_scanner_model_best.pth",
+    "checkpoint_sha256": "fa3454a0cf9f9259c669d2daf4c96b8c8ec4d67953b2d1234d773a5056bbcb13"
   },
   "sources": [
     "output/SEED_20260827/configs/supinit_nokd_40e.json",
